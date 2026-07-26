@@ -1,0 +1,495 @@
+{
+  "vi": {
+    "navigation": [
+      {
+        "id": "home",
+        "label": "Trang chủ"
+      },
+      {
+        "id": "about",
+        "label": "Giới thiệu"
+      },
+      {
+        "id": "skills",
+        "label": "Kỹ năng"
+      },
+      {
+        "id": "education",
+        "label": "Học vấn"
+      },
+      {
+        "id": "experience",
+        "label": "Kinh nghiệm"
+      },
+      {
+        "id": "projects",
+        "label": "Dự án"
+      },
+      {
+        "id": "contact",
+        "label": "Liên hệ"
+      }
+    ],
+    "hero": {
+      "greeting": "Xin chào, tôi là",
+      "name": "Trương Quang Trung",
+      "role": "Full-Stack Developer",
+      "highlights": [
+        "C# & .NET",
+        "React",
+        "AWS",        
+        "MySQL & SQL Server"
+      ],
+      "secondaryCta": "Liên hệ",
+      "photoPlaceholder": "Ảnh đại diện sẽ thêm sau"
+    },
+    "about": {
+      "title": "Giới thiệu",
+      "subtitle": "Mục tiêu nghề nghiệp",
+      "description": "Là một lập trình viên trong phát triển ứng dụng sử dụng, tôi đam mê thiết kế và xây dựng các phần mềm sáng tạo, hiệu năng cao và thân thiện với người dùng. Tôi mong muốn áp dụng kỹ năng lập trình và tư duy logic và sáng tạo của mình để phát triển những sản phẩm không chỉ hiệu quả mà còn mang lại cho người dùng trải nghiệm tuyệt vời.",
+      "values": [
+        "Có tư duy hệ thống tốt, có thể xử lý các bài toán nghiệp vụ phức tạp.",
+        "Có khả năng kết hợp tốt giữa Backend, Frontend và DevOps.",
+        "Có khả năng làm việc hiệu quả trong team.",
+        "Tập trung vào chất lượng code và trải nghiệm người dùng."
+      ]
+    },
+    "skills": {
+      "title": "Kỹ năng",
+      "subtitle": "Công nghệ và nền tảng chính",
+      "groups": [
+        {
+          "title": "Programming",
+          "items": [
+            "C#",
+            "JavaScript"
+          ]
+        },
+        {
+          "title": "Backend",
+          "items": [
+            ".NET"
+          ]
+        },
+        {
+          "title": "Frontend",
+          "items": [
+            "React.js"
+          ]
+        },
+        {
+          "title": "Database",
+          "items": [
+            "SQL Server",
+            "MySQL"
+          ]
+        },
+        {
+          "title": "Tool",
+          "items": [
+            "Docker",
+            "Git",
+            "Postman"
+          ]
+        },
+        {
+          "title": "Cloud",
+          "items": [
+            "AWS"
+          ]
+        }
+      ]
+    },
+    "experience": {
+      "title": "Kinh nghiệm",
+      "subtitle": "Hành trình làm việc",
+      "items": [
+        {
+          "period": "3/2026 - 8/2026",
+          "company": "Denso Viet Nam",
+          "position": "Full-Stack Developer",
+          "description": "Xây dựng các ứng dụng web hướng nghiệp vụ, tối ưu quy trình cho nội bộ doanh nghiệp.",
+          "technologies": [
+            "C#",
+            ".NET",
+            "Blazor",
+            "SQL Server"
+          ]
+        },
+        {
+          "period": "6/2025 - 12/2025",
+          "company": "CMC Global",
+          "position": "Frontend Developer",
+          "description": "Xây dựng các ứng dụng web hướng nghiệp vụ, tối ưu quy trình và tích hợp dịch vụ bên thứ ba cho khách hàng doanh nghiệp.",
+          "technologies": [
+            "React",
+            "TypeScript",
+            "SharePoint"
+          ]
+        }
+        
+      ]
+    },
+    "projects": {
+      "title": "Các dự án đã tham gia",
+      "subtitle": "",
+      "items": [
+        {
+          "period": "2026",
+          "name": "Hệ thống quản lý thay đổi kỹ thuật EMS",
+          "client": "Denso Viet Nam",
+          "role": "Full-stack Developer",
+          "teamSize": 4,
+          "summary": "Hệ thống quản lý quy trình thay đổi kỹ thuật (ECI), hỗ trợ theo dõi yêu cầu, đánh giá tác động, quản lý tài liệu và phê duyệt nhiều cấp trên nền tảng nội bộ.",
+          "technologies": [
+            "Blazor",
+            "C#",
+            ".NET",
+            "SQL Server"
+          ],
+          "highlights": [
+            "Phát triển quy trình tạo, chỉnh sửa, nhập dữ liệu và theo dõi yêu cầu ECI",
+            "Xây dựng luồng khảo sát, điều tra và phê duyệt nhiều cấp theo từng bộ phận.",
+            "Quản lý sản phẩm, tài liệu, tệp đính kèm và lịch trình triển khai.",
+            "Cập nhật trạng thái theo thời gian thực với SignalR và lưu lịch sử thao tác.",
+            "Xây dựng dashboard theo dõi tiến độ, trạng thái xử lý và các yêu cầu chờ duyệt."
+          ]
+        },
+        {
+          "period": "2025",
+          "name": "Hệ điều hành doanh nghiệp",
+          "client": "CMC Global",
+          "role": "Frontend Developer",
+          "teamSize": 7,
+          "summary": "Tham gia phát triển hệ thống quản lý vận hành doanh nghiệp trong lĩnh vực hàng không, cung cấp giao diện trực quan giúp quản lý bản vẽ kỹ thuật máy bay và hỗ trợ cán bộ vận hành thực hiện công việc hiệu quả.",
+          "technologies": [
+            "ReactJS",
+            "JavaScript",
+            "SharePoint"
+          ],
+          "highlights": [
+            "Phát triển giao diện người dùng bằng ReactJS trên nền tảng SharePoint.",
+            "Áp dụng các kỹ thuật tối ưu rendering để cải thiện hiệu năng và trải nghiệm người dùng.",
+            "Thiết kế giao diện trực quan, đảm bảo tính nhất quán và dễ sử dụng cho người vận hành."
+          ]
+        },
+        {
+          "period": "2025",
+          "name": "Ứng dụng luyện tập trắc nghiệm",
+          "client": "Phenikaa University",
+          "role": "Full-Stack Developer",
+          "teamSize": 1,
+          "summary": "Ứng dụng luyện thi trực tuyến được xây dựng bằng ReactJS, Node.js và Firebase, cho phép người dùng luyện tập các bài thi trắc nghiệm, theo dõi kết quả học tập và hỗ trợ quản trị nội dung câu hỏi.",
+          "technologies": [
+            "ReactJS",
+            "Node.js",
+            "Firebase"
+          ],
+          "highlights": [
+            "Phát triển giao diện người dùng bằng ReactJS với trải nghiệm trực quan.",
+            "Xây dựng REST API bằng Node.js để quản lý người dùng và bài thi.",
+            "Tích hợp Firebase Authentication và Firestore để lưu trữ dữ liệu.",
+            "Phát triển chức năng làm bài thi, chấm điểm tự động và lưu lịch sử kết quả.",
+            "Xây dựng trang quản trị hỗ trợ quản lý câu hỏi, đề thi và người dùng."
+          ]
+        },
+        {
+          "period": "2025",
+          "name": "Hệ thống quản lý nhà thuốc",
+          "client": "Phenikaa University",
+          "role": "Full-Stack Developer",
+          "teamSize": 1,
+          "summary": "Ứng dụng quản lý nhà thuốc hỗ trợ quản lý thuốc, nhà cung cấp, tồn kho và hoạt động nhập, bán hàng trên nền tảng desktop.",
+          "technologies": [
+            "C#",
+            "WPF",
+            "SQL Server"
+          ],
+          "highlights": [
+            "Thiết kế và phát triển giao diện desktop bằng WPF.",
+            "Xây dựng kiến trúc DAO/DTO để tách biệt tầng dữ liệu và nghiệp vụ.",
+            "Phát triển các chức năng quản lý thuốc, nhà cung cấp và tồn kho.",
+            "Xây dựng quy trình nhập hàng, bán hàng và quản lý hóa đơn.",
+            "Tích hợp xác thực người dùng, lịch sử giao dịch và báo cáo thống kê cơ bản."
+          ]
+        }
+      ]
+    },
+    "education": {
+      "title": "Học vấn",
+      "subtitle": "Nền tảng chuyên môn",
+      "items": [
+        {
+          "period": "2022 - 2026",
+          "school": "Đại học Phenikaa",
+          "major": "Kỹ thuật phần mềm"
+        }
+      ],
+      "recognitionTitle": "Chứng chỉ",
+      "recognitionLinks": [
+        {
+          "title": "AWS Certified Cloud Practitioner (July/2026)",
+          "url": "https://cp.certmetrics.com/amazon/en/public/verify/credential/4ead3881b95e4017b9afe9a5b0ae9099"
+        }
+      ]
+    },
+    "contact": {
+      "title": "Liên hệ",
+      "subtitle": "Sẵn sàng trao đổi dự án mới",
+      "description": "Tôi luôn sẵn sàng tham gia các dự án có tính thách thức cao và giá trị thực tiễn.",
+      "emailLabel": "Email",
+      "phoneLabel": "Điện thoại - Zalo",
+      "addressLabel": "Địa chỉ",
+      "email": "tqtrung25041@gmail.com",
+      "phone": "0334 795 956",
+      "address": "Hà Nội, Việt Nam"
+    },
+    "footer": "© Truong Quang Trung. All rights reserved."
+  },
+  "en": {
+    "navigation": [
+      {
+        "id": "home",
+        "label": "Home"
+      },
+      {
+        "id": "about",
+        "label": "About"
+      },
+      {
+        "id": "skills",
+        "label": "Skills"
+      },
+      {
+        "id": "education",
+        "label": "Education"
+      },
+      {
+        "id": "experience",
+        "label": "Experience"
+      },
+      {
+        "id": "projects",
+        "label": "Projects"
+      },
+      {
+        "id": "contact",
+        "label": "Contact"
+      }
+    ],
+    "hero": {
+      "greeting": "Hello, I'm",
+      "name": "Truong Quang Trung",
+      "role": "Full-Stack Developer",
+      "highlights": [
+        "C# & .NET",
+        "React",
+        "AWS",
+        "MySQL & SQL Server"
+      ],
+      "secondaryCta": "Contact",
+      "photoPlaceholder": "Profile photo will be added later"
+    },
+    "about": {
+      "title": "About",
+      "subtitle": "Career objective",
+      "description": "As a developer focused on application development, I am passionate about designing and building innovative, high-performance, and user-friendly software. I aim to apply my programming skills, logical thinking, and creativity to create products that are not only effective but also deliver a great user experience.",
+      "values": [
+        "Strong systems thinking and able to handle complex business problems.",
+        "Able to work well across Backend, Frontend, and DevOps.",
+        "Able to work effectively in a team.",
+        "Focused on code quality and user experience."
+      ]
+    },
+    "skills": {
+      "title": "Skills",
+      "subtitle": "Core technologies and platforms",
+      "groups": [
+        {
+          "title": "Programming",
+          "items": [
+            "C#",
+            "JavaScript"
+          ]
+        },
+        {
+          "title": "Backend",
+          "items": [
+            ".NET"
+          ]
+        },
+        {
+          "title": "Frontend",
+          "items": [
+            "React.js"
+          ]
+        },
+        {
+          "title": "Database",
+          "items": [
+            "SQL Server",
+            "MySQL"
+          ]
+        },
+        {
+          "title": "Tool",
+          "items": [
+            "Docker",
+            "Git",
+            "Postman"
+          ]
+        },
+        {
+          "title": "Cloud",
+          "items": [
+            "AWS"
+          ]
+        }
+      ]
+    },
+    "experience": {
+      "title": "Experience",
+      "subtitle": "Professional journey",
+      "items": [
+        {
+          "period": "3/2026 - 8/2026",
+          "company": "Denso Viet Nam",
+          "position": "Full-Stack Developer",
+          "description": "Built business-oriented web applications and optimized internal enterprise workflows.",
+          "technologies": [
+            "C#",
+            ".NET",
+            "Blazor",
+            "SQL Server"
+          ]
+        },
+        {
+          "period": "6/2025 - 12/2025",
+          "company": "CMC Global",
+          "position": "Frontend Developer",
+          "description": "Built business-oriented web applications, optimized workflows, and integrated third-party services for enterprise clients.",
+          "technologies": [
+            "React",
+            "TypeScript",
+            "SharePoint"
+          ]
+        }
+      ]
+    },
+    "projects": {
+      "title": "Projects I have participated in",
+      "subtitle": "",
+      "items": [
+        {
+          "period": "2026",
+          "name": "EMS Engineering Change Management System",
+          "client": "Denso Viet Nam",
+          "role": "Full-stack Developer",
+          "teamSize": 4,
+          "summary": "A system for managing the engineering change process (ECI), supporting request tracking, impact assessment, document management, and multi-level approvals on an internal platform.",
+          "technologies": [
+            "Blazor",
+            "C#",
+            ".NET",
+            "SQL Server"
+          ],
+          "highlights": [
+            "Developed workflows for creating, editing, importing data, and tracking ECI requests.",
+            "Built survey, investigation, and multi-level approval flows by department.",
+            "Managed products, documents, attachments, and deployment schedules.",
+            "Updated status in real time with SignalR and stored operation history.",
+            "Built a dashboard to track progress, processing status, and pending approvals."
+          ]
+        },
+        {
+          "period": "2025",
+          "name": "Enterprise Operating System",
+          "client": "CMC Global",
+          "role": "Frontend Developer",
+          "teamSize": 7,
+          "summary": "Contributed to an enterprise operations management system in the aviation domain, providing an intuitive UI for managing aircraft technical drawings and helping operators work more effectively.",
+          "technologies": [
+            "ReactJS",
+            "JavaScript",
+            "SharePoint"
+          ],
+          "highlights": [
+            "Developed user interfaces with ReactJS on the SharePoint platform.",
+            "Applied rendering optimization techniques to improve performance and user experience.",
+            "Designed an intuitive UI with consistency and usability for operators."
+          ]
+        },
+        {
+          "period": "2025",
+          "name": "Multiple-Choice Practice Application",
+          "client": "Phenikaa University",
+          "role": "Full-Stack Developer",
+          "teamSize": 1,
+          "summary": "An online exam practice app built with ReactJS, Node.js, and Firebase that lets users practice multiple-choice tests, track learning results, and support question content administration.",
+          "technologies": [
+            "ReactJS",
+            "Node.js",
+            "Firebase"
+          ],
+          "highlights": [
+            "Developed the user interface with ReactJS for an intuitive experience.",
+            "Built REST APIs with Node.js to manage users and exams.",
+            "Integrated Firebase Authentication and Firestore for data storage.",
+            "Developed exam-taking features, automatic grading, and result history.",
+            "Built an admin page to manage questions, exams, and users."
+          ]
+        },
+        {
+          "period": "2025",
+          "name": "Pharmacy Management System",
+          "client": "Phenikaa University",
+          "role": "Full-Stack Developer",
+          "teamSize": 1,
+          "summary": "A pharmacy management application for managing medicines, suppliers, inventory, and stock-in/sales operations on a desktop platform.",
+          "technologies": [
+            "C#",
+            "WPF",
+            "SQL Server"
+          ],
+          "highlights": [
+            "Designed and developed the desktop UI with WPF.",
+            "Built a DAO/DTO architecture to separate data and business layers.",
+            "Developed features for managing medicines, suppliers, and inventory.",
+            "Built stock-in, sales, and invoice management workflows.",
+            "Integrated user authentication, transaction history, and basic statistical reports."
+          ]
+        }
+      ]
+    },
+    "education": {
+      "title": "Education",
+      "subtitle": "Academic background",
+      "items": [
+        {
+          "period": "2022 - 2026",
+          "school": "Phenikaa University",
+          "major": "Software Engineering"
+        }
+      ],
+      "recognitionTitle": "Certifications",
+      "recognitionLinks": [
+        {
+          "title": "AWS Certified Cloud Practitioner (July/2026)",
+          "url": "https://cp.certmetrics.com/amazon/en/public/verify/credential/4ead3881b95e4017b9afe9a5b0ae9099"
+        }
+      ]
+    },
+    "contact": {
+      "title": "Contact",
+      "subtitle": "Open to discussing new projects",
+      "description": "I am always ready to join challenging projects with practical value.",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone - Zalo",
+      "addressLabel": "Address",
+      "email": "tqtrung25041@gmail.com",
+      "phone": "0334 795 956",
+      "address": "Hanoi, Vietnam"
+    },
+    "footer": "© Truong Quang Trung. All rights reserved."
+  }
+}
